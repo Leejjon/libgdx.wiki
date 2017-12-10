@@ -13,4 +13,6 @@ After that has been done, merge the master branch into your custom branch.
 
 When you want to change something:
 * Make a branch for it using `git checkout -b nameofthechange`.
-* Commit and push your modifications.
+* Commit your modifications.
+* Push them to github with `git push origin nameofthechange`.
+* Go to github and click on "Compare & Pull request" on the new branch. Merge them to the libgdx master branch. Don't merge them into your forked repo, as the change will come in anyway when we sync the fork (if the libgdx contributors accept it).
