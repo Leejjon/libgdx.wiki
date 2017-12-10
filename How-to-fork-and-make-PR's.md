@@ -10,3 +10,7 @@ If libgdx updates, the fork also needs to be updated, follow these steps:
 https://help.github.com/articles/merging-an-upstream-repository-into-your-fork/
 
 After that has been done, merge the master branch into your custom branch.
+
+When you want to change something:
+* Make a branch for it using `git checkout -b nameofthechange`.
+* Commit and push your modifications.
